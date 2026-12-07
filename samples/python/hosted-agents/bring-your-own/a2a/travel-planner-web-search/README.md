@@ -134,10 +134,10 @@ and [pricing](https://www.microsoft.com/bing/apis/grounding-pricing).
 
 ## Azure Developer CLI: deploy first
 
-Use **azd 1.37.2+**, Azure CLI and the agent extension:
+Use **azd 1.37.2+**, **azure.ai.agents 1.1.0**, Azure CLI and the agent extension:
 
 ```text
-azd extension install azure.ai.agents --version 1.0.0-beta.23 --source azd
+azd extension install azure.ai.agents --version 1.0.0 --source azd
 azd auth login
 az login
 ```
@@ -145,26 +145,11 @@ az login
 If installed, update the extension instead:
 
 ```text
-azd extension update azure.ai.agents --version 1.0.0-beta.23 --source azd
+azd extension update azure.ai.agents --version 1.0.0 --source azd
 ```
 
 Enable native A2A in the **same terminal** used for the rest of the commands.
 If the prompt starts with `PS`, use PowerShell:
-
-```powershell
-$env:AZD_ALPHA_ENABLE_AGENTS_A2A = "true"
-$env:AZD_ALPHA_ENABLE_AGENTS_A2A
-```
-
-For Command Prompt (`cmd.exe`) instead:
-
-```cmd
-set "AZD_ALPHA_ENABLE_AGENTS_A2A=true"
-echo %AZD_ALPHA_ENABLE_AGENTS_A2A%
-```
-
-The check should print `true`. Repeat the appropriate block in every new
-terminal. `set` in PowerShell does not set this environment variable.
 
 ### 1. Initialize in an empty folder
 
