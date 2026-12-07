@@ -250,7 +250,7 @@ az role assignment create --assignee-object-id "<PLANNER-INSTANCE-PRINCIPAL-ID>"
 ```
 
 Use the same project ARM ID passed to init, not the HTTPS endpoint. This is a
-project-wide runtime grant: review it with the owner and allow propagation.
+project-wide runtime grant: review it with the owner and allow propagation (takes ~2 minutes for RBAC propagation).
 Do not invoke before this grant. Card 404s can indicate an incorrect endpoint
 or masked authorization failure. Negative authorization checks were observed
 cached for five minutes during the bug bash; after an early failed probe, allow
