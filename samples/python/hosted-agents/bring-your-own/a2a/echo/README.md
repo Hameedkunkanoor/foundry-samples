@@ -32,7 +32,7 @@ User <-- saved Task and artifact
 ## Prerequisites
 
 - Python **3.13**, uv **0.11.7 or later** for local execution.
-- azd **1.37.2**, agent extension **1.0.0-beta.23** for hosted deployment.
+- azd **1.37.2**, agent extension **1.0.0** for hosted deployment.
 - A Foundry project enabled for native A2A and hosted Task storage, with
   permission to deploy/invoke agents. First-time users:
   [create a project](https://learn.microsoft.com/azure/foundry/how-to/create-projects).
@@ -53,7 +53,6 @@ From a new empty deployment folder:
 ```powershell
 azd extension update azure.ai.agents --version 1.0.0-beta.23 --source azd
 azd auth login
-$env:AZD_ALPHA_ENABLE_AGENTS_A2A = "true"
 
 azd ai agent init --src . `
     -t "https://github.com/Hameedkunkanoor/foundry-samples/blob/feature/a2a-llm-release-planner/samples/python/hosted-agents/bring-your-own/a2a/echo/azure.yaml" `
